@@ -378,6 +378,15 @@
     "isOfficial": false
   },
   {
+    "name": "SealedIn MCP",
+    "repo": "sealedin/sealedin.github.io",
+    "url": "https://github.com/sealedin/sealedin.github.io/tree/main/mcp",
+    "description": "Free, no-registration model and documentation discovery for a privacy-focused AI router, including uncensored models and abliterated routes. Local npm client optionally enables prepaid inference.",
+    "category": "Aggregators",
+    "language": "JavaScript",
+    "isOfficial": true
+  },
+  {
     "name": "IO-Aerospace-software-community/mcp-server",
     "repo": "IO-Aerospace-software-engineering/mcp-server",
     "url": "https://github.com/IO-Aerospace-software-engineering/mcp-server",
